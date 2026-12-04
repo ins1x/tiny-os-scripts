@@ -1,0 +1,2 @@
+:: Download a web page with all assets – like stylesheets and inline images – that are required to properly display the web page offline.
+wget ‐‐page-requisites ‐‐span-hosts ‐‐convert-links ‐‐adjust-extension http://example.com/dir/file
