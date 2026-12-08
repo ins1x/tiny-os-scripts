@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+;[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+;Crash Control - Show BSOD details instead of the sad smiley
+"DisplayParameters"=dword:00000001

@@ -1,0 +1,229 @@
+Windows Registry Editor Version 5.00 
+
+;No policies
+
+;Apps - Disable 'Let apps use advertising ID'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\AdvertisingInfo]
+"Enabled"=dword:00000000
+
+;Apps - Disable 'Let apps on my other devices open apps and continue experiences on this device'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\SmartGlass]
+"UserAuthPolicy"=dword:00000000
+
+;Apps - Disable 'Allow Apps to access your microphone'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\microphone]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your location'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\location]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your webcam'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\webcam]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your notifications'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\userNotificationListener]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your motion'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\activity]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your account info'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\userAccountInformation]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your contacts'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\contacts]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your calendar'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\appointments]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your call history'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\phoneCallHistory]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your email'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\email]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your tasks'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\userDataTasks]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your messaging'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\chat]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your radios'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\radios]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your other devices'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\bluetoothSync]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your app diagnostics'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\appDiagnostics]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your documents'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\documentsLibrary]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your pictures'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\picturesLibrary]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your videos'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\videosLibrary]
+"Value"="Deny"
+
+;Apps - Disable 'Allow Apps to access your file systems'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\CapabilityAccessManager\ConsentStore\broadFileSystemAccess]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps use my camera'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{E5323777-F976-4f5b-9B55-B94699C46E44}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps use my microphone'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{2EEF81BE-33FA-4800-9670-1CD474972C3F}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps access my notifications'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{52079E78-A92B-413F-B213-E8FE35712E72}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps access my contacts'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{7D7E8402-7C54-4821-A34E-AEEFD62DED93}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps access my calendar'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{D89823BA-7180-4B81-B50C-7E471E6121A3}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps access my call history'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{8BC668CF-7728-45BD-93F8-CF2B3B41D7AB}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps access and send email'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{9231CB4C-BF57-4AF3-8C55-FDA7BFCC04C5}]
+"Value"="Deny"
+
+;Apps - Disable 'Let apps read or send messages (text or MMS)'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{992AFA70-6F47-4148-B3E9-3003349C1548}]
+"Value"="Deny"
+
+;Apps -Disable 'Let apps control radios'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\{A8804298-2D5F-42E3-9531-9C8C39EB29CE}]
+"Value"="Deny"
+
+;Apps - Disable 'Let your apps automatically share and sync info with wireless devices that don’t explicitly pair with your PC, tablet, or phone'
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\DeviceAccess\Global\LooselyCoupled]
+"Value"="Deny"
+
+;Apps - Disable 'An app default was reset' for (most 3D object files) (Microsoft 3D Builder)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXvhc4p7vz4b485xfp46hhk3fq3grkdgjg]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for .htm, .html (Microsoft Edge)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppX4hxtad77fbk3jkkeerkrm0ze94wjf3s9]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for .pdf (Microsoft Edge)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXd4nrz8ff68srnhf9t5a8sbjyar1cr723]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for .svg (Microsoft Edge)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXde74bfzw9j31bzhcvsrxsyjnhhbq66cs]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for .xml (Microsoft Edge)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXcc58vyzkbjbs4ky0mxrmxf8278rk9b3t]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for (most movie formats) (Microsoft Photos)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXk0g4vb8gvt7b93tg50ybcy892pge6jmt]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for (most image formats) (Microsoft Photos)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppX43hnxtbyyps62jhe9sqpdzxn1790zetc]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for (most raw image formats) (Microsoft Photos)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppX9rkaq77s0jzh1tyccadx9ghba15r6t3h]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for (most audio formats) (Zune Music)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppXqj98qxeaynz6dv4459ayz6bnqxbyaqcs]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable 'An app default was reset' for (most movie formats) (Zune Video)
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Classes\AppX6eg8h5sxqq90pv53845wmnbewywdqq5h]
+"NoOpenWith"=""
+"NoStaticDefaultVerb"=""
+
+;Apps - Disable SmartScreen Filter for Store Apps
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\AppHost]
+"EnableWebContentEvaluation"=dword:00000000
+
+;Apps - Disable 'Let Apps run in the background' #1
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications]
+"GlobalUserDisabled"=dword:00000001
+
+;Apps - Disable 'Let Apps run in the background' #2
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\Search]
+"BackgroundAppGlobalToggle"=dword:00000000
+
+;Apps - Disable automatic installation
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\BackgroundAccessApplications\Microsoft.Windows.ContentDeliveryManager_cw5n1h2txyewy]
+"Disabled"=dword:00000001
+
+;Apps - Disable specific suggested apps
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager\SuggestedApps]
+;Wunderlist
+"6Wunderkinder.Wunderlist_b4cwydgxqx59r"=dword:00000000
+;Bing Finance
+"Microsoft.BingFinance_8wekyb3d8bbwe"=dword:00000000
+;Bing News
+"Microsoft.BingNews_8wekyb3d8bbwe"=dword:00000000
+;Bing Weather
+"Microsoft.BingWeather_8wekyb3d8bbwe"=dword:00000000
+;Fresh Paint
+"Microsoft.FreshPaint_8wekyb3d8bbwe"=dword:00000000
+;Solitaire Collection
+"Microsoft.MicrosoftSolitaireCollection_8wekyb3d8bbwe"=dword:00000000
+;Network Speed Test
+"Microsoft.NetworkSpeedTest_8wekyb3d8bbwe"=dword:00000000
+;Office Sway
+"Microsoft.Office.Sway_8wekyb3d8bbwe"=dword:00000000
+;Remote Desktop
+"Microsoft.RemoteDesktop_8wekyb3d8bbwe"=dword:00000000
+;Windows Alarms
+"Microsoft.WindowsAlarms_8wekyb3d8bbwe"=dword:00000000
+;Windows Sound Recorder
+"Microsoft.WindowsSoundRecorder_8wekyb3d8bbwe"=dword:00000000
+
+;Apps - Disable additional foistware
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\ContentDeliveryManager]
+"FeatureManagementEnabled"=dword:00000000
+"OemPreInstalledAppsEnabled"=dword:00000000
+"PreInstalledAppsEnabled"=dword:00000000
+"RemediationRequired"=dword:00000000
+"SubscribedContentEnabled"=dword:00000000
+
+;Apps - Disable automatically installing suggested apps
+"SilentInstalledAppsEnabled"=dword:00000000

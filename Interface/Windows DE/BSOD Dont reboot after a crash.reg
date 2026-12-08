@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+;Crash Control - Don't reboot after a crash
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\CrashControl]
+"AutoReboot"=dword:00000000

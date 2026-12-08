@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+;Notepad font Fixedsys 9pt
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Notepad]
+"lfFaceName"="Fixedsys"
+"iPointSize"=dword:0000005a

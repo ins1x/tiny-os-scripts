@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+;Don't replace Command Prompt with Windows PowerShell in the right-click start button menu or when pressing Windows key + X
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced]
+"DontUsePowerShellOnWinX"=dword:00000001

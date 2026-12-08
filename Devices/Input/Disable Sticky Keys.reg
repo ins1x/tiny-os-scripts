@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+;Keyboard - Disable Sticky Keys
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Control Panel\Accessibility\StickyKeys]
+"Flags"="506"

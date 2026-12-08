@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\ImmersiveShell]
+;Disable automatically tablet mode switching
+"ConvertibleSlateModePromptPreference"=dword:00000000

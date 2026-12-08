@@ -1,0 +1,5 @@
+Windows Registry Editor Version 5.00 
+
+;Disable blocking downloaded files ('Do not preserve zone information in file attachments')
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Software\Microsoft\Windows\CurrentVersion\Policies\Attachments]
+"SaveZoneInformation"=dword:00000001

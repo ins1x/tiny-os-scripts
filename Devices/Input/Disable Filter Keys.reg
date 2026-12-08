@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+;Filter Keys - An accessibility feature in Windows that causes the system to ignore accidental, overly brief, or repeated key presses.
+;Keyboard - Disable Filter Keys
+[HKEY_LOCAL_MACHINE\DefaultUserProfile\Control Panel\Accessibility\Keyboard Response]
+"Flags"="122"
