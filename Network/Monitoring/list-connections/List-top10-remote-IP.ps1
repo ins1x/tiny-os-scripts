@@ -1,0 +1,2 @@
+# Top 10 Remote IP Addresses
+Get-NetTCPConnection -State Established | Group-Object RemoteAddress | Sort-Object Count -Descending | Select-Object -First 10 @{Name='RemoteIP';Expression={$_.Name}}, Count | Format-Table -AutoSize
